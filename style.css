@@ -290,10 +290,11 @@ span {
 }
 
 .card5 img {
-    height: 180px;
-    width: 150px;
+    height: 150px;
+    width: 140px;
     object-fit: cover;
     margin-left: 15px;
+    padding-top: 15px;
 }
 
 .content5 {

@@ -51,6 +51,8 @@ span {
 
 .icon {
     display: none;
+    padding-right: 20px;
+    font-size: 25px;
 }
 
 /* hero section  */
@@ -153,9 +155,11 @@ span {
 
 /* delivery cards */
 .delivery {
-    display: flex;
-    gap: 120px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
     font-family: 'Poppins', sans-serif;
+    font-weight: 550;
 }
 
 .content1 {
@@ -166,13 +170,12 @@ span {
     border-radius: 20px;
     align-items: center;
     color: white;
-    margin-left: 30px;
+    margin-left: 40px;
 }
 
 .card1 i {
     color: #F9A602;
     margin-right: 10px;
-    margin-left: 10px;
 }
 
 .card1 p {
@@ -207,6 +210,11 @@ span {
     line-height: 1.3;
 }
 
+.card2:hover {
+    transition-duration: 1s;
+    transform: translateY(-7px);
+}
+
 /* crad 3 */
 .content3 {
     display: flex;
@@ -230,6 +238,11 @@ span {
     line-height: 1.3;
 }
 
+.card3:hover {
+    transition-duration: 1s;
+    transform: translateY(-7px);
+}
+
 /* crad 4 */
 .content4 {
     display: flex;
@@ -251,4 +264,165 @@ span {
 
 .card4 p {
     line-height: 1.3;
+}
+
+.card4:hover {
+    transition-duration: 1s;
+    transform: translateY(-7px);
+}
+
+.popular {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    text-decoration: underline #F9A602;
+    margin-top: 15px;
+}
+
+/* card 5 */
+.card5 {
+    display: flex;
+}
+
+.menucard {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    display: grid;
+}
+
+.card5 img {
+    height: 180px;
+    width: 150px;
+    object-fit: cover;
+    margin-left: 15px;
+}
+
+.content5 {
+    margin-top: 38px;
+    margin-left: 15px;
+    line-height: 1.5;
+}
+
+.content5 h5 {
+    font-size: 20px;
+}
+
+/* card 6 */
+.card6 {
+    display: flex;
+}
+
+.card6 img {
+    height: 150px;
+    width: 150px;
+    margin-top: 17px;
+    object-fit: cover;
+}
+
+.content6 {
+    margin-top: 38px;
+    margin-left: 5px;
+    line-height: 1.5;
+}
+
+.content6 h5 {
+    font-size: 20px;
+}
+
+/* card7 */
+.card7 {
+    display: flex;
+}
+
+.card7 img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+
+.content7 {
+    margin-top: 38px;
+    margin-left: 15px;
+    line-height: 1.5;
+}
+
+.content7 h5 {
+    font-size: 20px;
+}
+
+/* card8 */
+.card8 {
+    display: flex;
+}
+
+.card8 img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+
+.content8 {
+    margin-top: 38px;
+    margin-left: 15px;
+    line-height: 1.5;
+}
+
+.content8 h5 {
+    font-size: 20px;
+}
+
+/* Media Query  */
+@media(max-width:450px) {
+    .icon {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .navbar h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .image img {
+        height: 200px;
+        width: 500px;
+        object-fit: contain;
+    }
+
+    .about h3 {
+        font-size: 18px
+    }
+
+    .about h1 {
+        font-size: 25px;
+    }
+
+    .about p {
+        font-size: 12px;
+    }
+
+    .order {
+        font-size: 10px
+    }
+
+    .view {
+        font-size: 10px;
+    }
+
+    .fast {
+        font-size: 10px;
+    }
+
+    .card1 {
+        margin-top: 100px;
+        margin-left: 0;
+    }
 }
